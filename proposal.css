@@ -1,0 +1,10 @@
+/* The thin strip above each version. Not part of either design: remove this file,
+   its <link>, and the .proposal block when a version is chosen. */
+.proposal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: .2rem 1.25rem; background: #e4e6e9; color: #1b191a; font: 400 .9375rem/1.4 "Segoe UI", system-ui, sans-serif; }
+.proposal > * { padding: .55rem 0; margin: 0; }
+.proposal div { display: flex; gap: 1.5rem; padding: 0; }
+.proposal a { padding: .55rem 0; color: inherit; text-underline-offset: 3px; }
+.proposal a:focus-visible { outline: 3px solid #2f6f8a; outline-offset: 2px; }
+@media (min-width: 1041px) {
+  .hero { min-height: min(calc(100svh - 173px), 800px); }
+}
