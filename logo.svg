@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 415" role="img" aria-label="Demny">
+  <defs>
+    <linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbf7f5"/><stop offset=".5" stop-color="#d9d3d2"/><stop offset="1" stop-color="#f3eeec"/></linearGradient>
+    <filter id="g" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".03 .05" numOctaves="6" seed="8"/>
+      <feColorMatrix values="0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .47  1.3 0 0 0 -.5"/>
+      <feComposite in2="SourceAlpha" operator="in" result="n"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="n"/></feMerge>
+    </filter>
+  </defs>
+  <g fill="url(#m)" fill-rule="evenodd" filter="url(#g)">
+    <path d="M10 215 45 185H190L440 10 690 185H835L870 215H678L440 50 202 215Z"/>
+    <path d="M533 20C575 4 628 15 657 60L666 78 684 88 706 116 678 148 655 141C650 119 630 107 608 119L612 134 568 103 581 88C590 60 570 32 533 20Z"/>
+    <path d="M397 118h40v38h-40zM443 118h40v38h-40zM397 162h40v38h-40zM443 162h40v38h-40z"/>
+    <path transform="translate(38 245) skewX(-6)" d="M0 0H105Q150 0 150 45V120Q150 165 105 165H0ZM52 38V127H84Q98 127 98 113V52Q98 38 84 38ZM164 0H288V38H216V63H278V100H216V127H288V165H164ZM302 0H368L395 78 422 0H488V165H438V78L410 165H380L352 78V165H302ZM502 0H556L602 88V0H652V165H600L552 74V165H502ZM660 0H716L741 60 766 0H822L767 105V165H715V105Z"/>
+  </g>
+</svg>
